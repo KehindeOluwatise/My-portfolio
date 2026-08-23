@@ -1,32 +1,36 @@
-# React + TypeScript + Vite
+# Personal Portfolio - Kehinde Oluwatise
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Welcome to my personal developer portfolio! This repository showcases my technical skills, experience, and the software systems I've built.
 
-Currently, two official plugins are available:
+## Live Deployments
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+*   **Vercel Live URL**: [https://my-portfolio-phi-beryl-35.vercel.app](https://my-portfolio-phi-beryl-35.vercel.app/)
+*   **GitHub Pages URL**: [https://KehindeOluwatise.github.io/My-portfolio/](https://KehindeOluwatise.github.io/My-portfolio/)
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## About Me
 
-## Expanding the Oxlint configuration
+I’m a Computer Science student at the University of Ilorin (UNILORIN) and a passionate Mobile App Developer with experience building modern, user-focused applications using Flutter and Dart.
 
-If you are developing a production application, we recommend enabling type-aware lint rules by installing `oxlint-tsgolint` and editing `.oxlintrc.json`:
+I currently work as a Software Development Intern at Macrotech Business Solutions Limited, where I contribute to the development of mobile applications, POS solutions, payment systems, healthcare applications, and other digital products.
 
-```json
-{
-  "$schema": "./node_modules/oxlint/configuration_schema.json",
-  "plugins": ["react", "typescript", "oxc"],
-  "options": {
-    "typeAware": true
-  },
-  "rules": {
-    "react/rules-of-hooks": "error",
-    "react/only-export-components": ["warn", { "allowConstantExport": true }]
-  }
-}
-```
+---
 
-See the [Oxlint rules documentation](https://oxc.rs/docs/guide/usage/linter/rules) for the full list of rules and categories.
+## Tech Stack
+
+*   **Mobile Development**: Flutter, Dart, Android
+*   **Frontend**: HTML5, CSS3, JavaScript, React.js, Next.js, Bootstrap, SCSS, Responsive Design
+*   **Backend & Databases**: Node.js, Express.js, PHP, MySQL, SQL, RESTful APIs
+*   **Tools**: Git, GitHub, VS Code, Android Studio, Figma, Postman, ClickUp
+*   **Software Engineering**: Debugging, Testing, State Management (Bloc/Cubit), Software Architecture
+
+---
+
+## Core Projects
+
+1.  **LUTH Patient POS & Health Care App** (Featured - Mobile App): Patient-centric hospital booking and POS billing system built with Flutter.
+2.  **Macro Estate POS** (Featured - Mobile App): Access control pass validation and utility payment portal on POS terminals.
+3.  **Benue State IGR POS** (Mobile App): Government Internally Generated Revenue collection POS application.
+4.  **Student Record Management System** (Web App): Database-driven student record manager built with PHP & MySQL.
+5.  **Portfolio Website** (Web App): Personal portfolio built with React & Tailwind CSS.
