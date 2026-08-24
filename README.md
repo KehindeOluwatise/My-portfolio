@@ -1,4 +1,4 @@
-# Personal Portfolio - Kehinde Oluwatise
+# Personal Portfolio - Oluwatise Kehinde
 
 Welcome to my personal developer portfolio! This repository showcases my technical skills, experience, and the software systems I've built.
 

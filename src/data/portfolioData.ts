@@ -60,7 +60,7 @@ export const portfolioData: {
   education: Education[];
 } = {
   profile: {
-    name: "Kehinde Oluwatise",
+    name: "Oluwatise Kehinde",
     title: "Mobile App & Software Developer",
     tagline: "Building modern, user-focused mobile applications and digital solutions.",
     bio: "I’m a Computer Science student at the University of Ilorin (UNILORIN) and a passionate Mobile App Developer with experience building modern, user-focused applications using Flutter and Dart. I currently work as a Software Development Intern at Macrotech Business Solutions Limited, where I contribute to the development and improvement of mobile applications, POS solutions, payment systems, healthcare applications, and other digital products. I enjoy transforming ideas and requirements into functional, scalable, and intuitive applications.",
