@@ -63,7 +63,7 @@ export const portfolioData: {
     name: "Oluwatise Kehinde",
     title: "Mobile App & Software Developer",
     tagline: "Building modern, user-focused mobile applications and digital solutions.",
-    bio: "I’m a Computer Science student at the University of Ilorin (UNILORIN) and a passionate Mobile App Developer with experience building modern, user-focused applications using Flutter and Dart. I currently work as a Software Development Intern at Macrotech Business Solutions Limited, where I contribute to the development and improvement of mobile applications, POS solutions, payment systems, healthcare applications, and other digital products. I enjoy transforming ideas and requirements into functional, scalable, and intuitive applications.",
+    bio: "I’m a Computer Science student at the University of Ilorin (UNILORIN) and a passionate Mobile App Developer with experience building modern, user-focused applications using Flutter and Dart. I currently work as a Mobile Application Developer at Macrotech Business Solutions Limited, where I contribute to the development and improvement of mobile applications, POS solutions, payment systems, healthcare applications, and other digital products. I enjoy transforming ideas and requirements into functional, scalable, and intuitive applications.",
     email: "kehindeoluwatise7@gmail.com",
     github: "https://github.com/KehindeOluwatise",
     linkedin: "https://linkedin.com/in/oluwatise-kehinde",
@@ -77,7 +77,7 @@ export const portfolioData: {
       title: "LUTH Patient POS & Health Care App",
       subtitle: "Hospital Patient Portal & Booking App",
       description: "A specialized Flutter mobile application and POS solution built for Lagos University Teaching Hospital (LUTH). Integrates secure patient verification, appointment scheduling, treatment plans, and POS payment workflows.",
-      role: "Mobile App Developer (Intern)",
+      role: "Mobile App Developer",
       tech: ["Flutter", "Dart", "REST APIs", "Bloc/Cubit", "State Management", "Git"],
       featured: true,
       achievements: [
@@ -91,7 +91,7 @@ export const portfolioData: {
       title: "Macro Estate POS",
       subtitle: "Estate Access Control & Utility POS",
       description: "A payment and access control solution deployed on POS terminals for residential estate management. Facilitates instant visitor clearance pass verification and utility bills collections.",
-      role: "Mobile App Developer (Intern)",
+      role: "Mobile App Developer",
       tech: ["Flutter", "Dart", "SQLite", "POS SDK", "Local Auth"],
       featured: true,
       achievements: [
@@ -104,7 +104,7 @@ export const portfolioData: {
       title: "Benue State IGR POS",
       subtitle: "Government Revenue Collection App",
       description: "A custom POS payment collection solution developed to streamline internally generated revenue (IGR) payments for Benue State, featuring secure logins and payment tracking.",
-      role: "Mobile App Developer (Intern)",
+      role: "Mobile App Developer",
       tech: ["Flutter", "Dart", "REST APIs", "Authentication", "POS SDK"],
       featured: false,
       achievements: [
@@ -127,15 +127,15 @@ export const portfolioData: {
     },
     {
       id: "project-5",
-      title: "Portfolio Website",
-      subtitle: "Responsive Developer Portfolio",
-      description: "A fully responsive personal portfolio website designed to showcase projects, skills, and developer experience.",
+      title: "SWZ Admin Dashboard",
+      subtitle: "Administrative Management Portal",
+      description: "A responsive web administration dashboard designed for system monitoring and user management, featuring role-based access, data visualization, and log reporting.",
       role: "Frontend Developer",
-      tech: ["HTML5", "CSS3", "JavaScript", "Responsive Design"],
+      tech: ["React.js", "TypeScript", "Tailwind CSS", "REST APIs"],
       featured: false,
       achievements: [
-        "Built a pixel-perfect, mobile-friendly landing page with modern CSS layout structures (Flexbox/Grid).",
-        "Implemented smooth scroll animations and dynamic content rendering using Vanilla JavaScript."
+        "Developed a responsive, interactive management dashboard with analytical charts, search filters, and user permission controls.",
+        "Integrated RESTful API endpoints for administrative actions, log monitoring, and real-time statistics updates."
       ]
     }
   ],
@@ -196,7 +196,7 @@ export const portfolioData: {
     {
       id: "exp-1",
       company: "Macrotech Business Solutions Limited",
-      role: "Software Development Intern",
+      role: "Mobile Application Developer",
       duration: "March 2026 - Present",
       description: [
         "Developed and enhanced cross-platform mobile applications using Flutter and Dart.",
