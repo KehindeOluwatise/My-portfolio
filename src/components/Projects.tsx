@@ -125,6 +125,27 @@ export const Projects: React.FC = () => {
                     </div>
                   </div>
 
+                  {/* Project Screenshot / Visual Header */}
+                  <div className="aspect-[16/10] w-full rounded-xl overflow-hidden mb-6 relative bg-white/5 border border-white/5 group-hover:border-primary-500/25 transition-all duration-300">
+                    {project.imageUrl ? (
+                      <img 
+                        src={project.imageUrl} 
+                        alt={project.title} 
+                        className="w-full h-full object-cover object-top group-hover:scale-105 transition-transform duration-500 ease-out"
+                        loading="lazy"
+                      />
+                    ) : (
+                      <div className="w-full h-full bg-gradient-to-tr from-primary-500/15 via-purple-500/5 to-accent-500/15 flex items-center justify-center relative overflow-hidden">
+                        {/* Abstract background mesh */}
+                        <div className="absolute inset-0 bg-[radial-gradient(ellipse_60%_50%_at_50%_50%,rgba(168,85,247,0.15),transparent)]" />
+                        <div className="absolute inset-0 shimmer-bg opacity-30" />
+                        <Award className="w-10 h-10 text-primary-400/40 group-hover:scale-110 group-hover:text-primary-400/60 transition-transform duration-300" />
+                      </div>
+                    )}
+                    {/* Shadow overlay */}
+                    <div className="absolute inset-0 bg-gradient-to-t from-[#08070b]/60 via-transparent to-transparent opacity-60 pointer-events-none" />
+                  </div>
+
                   {/* Project Details */}
                   <div className="space-y-3 mb-6">
                     <div className="space-y-1">

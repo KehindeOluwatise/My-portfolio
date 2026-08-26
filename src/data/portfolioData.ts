@@ -9,6 +9,7 @@ export interface Project {
   liveUrl?: string;
   featured: boolean;
   achievements: string[];
+  imageUrl?: string;
 }
 
 export interface Skill {
@@ -73,6 +74,21 @@ export const portfolioData: {
   },
   projects: [
     {
+      id: "project-magodo",
+      title: "Magodo Estate App",
+      subtitle: "Resident Utility & Access Control App",
+      description: "A comprehensive community management and resident services mobile application designed for the Magodo Residents Association (MRA) South West Zone. Integrates visitor pass generation, emergency security alerts, utility billing (electricity, water, dues), and community executive portals.",
+      role: "Mobile App Developer",
+      tech: ["Flutter", "Dart", "REST APIs", "Bloc/Cubit", "State Management", "Git"],
+      featured: true,
+      achievements: [
+        "Engineered secure QR-code visitor token generation and instant validation workflows for gate security.",
+        "Developed emergency alarm systems ('Security Alert' and 'Ambulance' dispatch triggers) linking residents with estate security guards and admins.",
+        "Integrated estate utilities module allowing residents to purchase electricity tokens, pay dues, buy airtime/data, and view real-time transaction activity."
+      ],
+      imageUrl: "/projects/magodo_mobile_home.jpg"
+    },
+    {
       id: "project-1",
       title: "LUTH Patient POS & Health Care App",
       subtitle: "Hospital Patient Portal & Booking App",
@@ -136,7 +152,8 @@ export const portfolioData: {
       achievements: [
         "Developed a responsive, interactive management dashboard with analytical charts, search filters, and user permission controls.",
         "Integrated RESTful API endpoints for administrative actions, log monitoring, and real-time statistics updates."
-      ]
+      ],
+      imageUrl: "/projects/swz_admin_overview.jpg"
     }
   ],
   skillCategories: [
