@@ -85,8 +85,7 @@ export const portfolioData: {
         "Engineered secure QR-code visitor token generation and instant validation workflows for gate security.",
         "Developed emergency alarm systems ('Security Alert' and 'Ambulance' dispatch triggers) linking residents with estate security guards and admins.",
         "Integrated estate utilities module allowing residents to purchase electricity tokens, pay dues, buy airtime/data, and view real-time transaction activity."
-      ],
-      imageUrl: "/projects/magodo_mobile_home.jpg"
+      ]
     },
     {
       id: "project-1",
@@ -152,8 +151,7 @@ export const portfolioData: {
       achievements: [
         "Developed a responsive, interactive management dashboard with analytical charts, search filters, and user permission controls.",
         "Integrated RESTful API endpoints for administrative actions, log monitoring, and real-time statistics updates."
-      ],
-      imageUrl: "/projects/swz_admin_overview.jpg"
+      ]
     }
   ],
   skillCategories: [
